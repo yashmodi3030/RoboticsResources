@@ -292,6 +292,12 @@ Docker is useful for robotics development because it allows you to:
 
 # Additional Robotics Resources
 
+## Awesome Embodied AI
+
+[Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) is an English and Chinese guide to robotics hardware, software, models and datasets, with links to the original sources.
+
+---
+
 ## ⭐ PythonRobotics
 
 [![PythonRobotics](https://img.shields.io/badge/GitHub-PythonRobotics-black?style=for-the-badge&logo=github)](https://github.com/AtsushiSakai/PythonRobotics)
