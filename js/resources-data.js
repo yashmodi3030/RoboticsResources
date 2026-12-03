@@ -199,6 +199,21 @@ const RESOURCES = [
     isNew: true
   },
   {
+    id: "additional-awesome-embodied-ai",
+    title: "Awesome Embodied AI",
+    category: "additional",
+    categoryName: "Algorithms & Notes",
+    type: "github",
+    typeName: "GitHub Repo",
+    url: "https://github.com/fendouai/awesome-embodied-ai",
+    author: "BotsTest",
+    description: "An English and Chinese guide to robotics hardware, software, models and datasets, with links to the original sources.",
+    tags: ["Robot Learning", "Hardware", "Simulation"],
+    phase: "phase-4",
+    recommended: false,
+    isNew: true
+  },
+  {
     id: "ros2-student-adi-singh",
     title: "Robotics Resources Guide (By Adi Singh, IIT Patna)",
     category: "ros2",
